@@ -104,8 +104,8 @@ CREATE TABLE apartados (
 INSERT INTO roles (nombre_rol) VALUES ('Administrador'), ('Vendedor');
 
 INSERT INTO usuarios (id_rol, nombre, usuario, password) VALUES
-(1, 'Alexia Admin', 'admin', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi'),
-(2, 'Vendedor Caja', 'vendedor', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi');
+(1, 'Alexia Admin', 'admin', '$2y$10$bg5Dp7X5l95dYHIN6r6Aj.IdSnft8ftVXvQKhEuDP8QlUVer0Ii2K'),
+(2, 'Vendedor Caja', 'vendedor', '$2y$10$bg5Dp7X5l95dYHIN6r6Aj.IdSnft8ftVXvQKhEuDP8QlUVer0Ii2K');
 
 INSERT INTO categorias (nombre) VALUES ('Celular'), ('Funda'), ('Mica'), ('Cargador'), ('Bocina');
 
